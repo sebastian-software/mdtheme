@@ -61,8 +61,8 @@ cargo install --git https://github.com/sebastian-software/mdtheme --tag mdtheme-
 
 Or run `cargo install --path . --locked` from a checkout. Cargo installs into its
 binary directory, usually `~/.cargo/bin`. The minimum Rust version is declared in
-`Cargo.toml`. crates.io publication requires separate registry authorization;
-until it is enabled, use Git or a local path instead of `cargo install mdtheme`.
+`Cargo.toml`. mdtheme is available through Git and local checkouts. We do not
+publish it to crates.io.
 
 ## GitHub Actions
 

@@ -1,7 +1,7 @@
 # Distribute native release binaries
 
 Status: accepted  
-Updated: 2026-11-10
+Updated: 2026-12-16
 
 ## Decision
 
@@ -15,8 +15,9 @@ match. The tag is created once by Release Please and never moved.
 
 Publish native archives and SHA-256 checksums on GitHub Releases. Offer the
 existing Sebastian Software Homebrew tap and a shell installer for macOS and
-Linux. Keep source installation through Cargo available; enable crates.io only
-when registry publishing is authorized.
+Linux. Keep source installation through Cargo available from Git and local
+checkouts. The release workflow needs no crates.io credentials because mise
+and the other binary installers use GitHub release assets.
 
 The installer defaults to the latest release and `~/.local/bin`, accepts a fixed
 version and destination, verifies the checksum, and checks that the binary runs
@@ -73,5 +74,8 @@ executed locally. CI builds the other release platforms.
 
 ## Amendment log
 
+- 2026-12-16: Removed the unused crates.io publication option. Cargo installs
+  from source still work, but `cargo install mdtheme` requires a registry
+  release that we do not provide.
 - 2026-11-10: Retired standards CLI ownership and the metadata stamp while
   preserving project-owned mise pins, README generation, and native checks.
