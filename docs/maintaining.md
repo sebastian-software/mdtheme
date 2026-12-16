@@ -58,9 +58,8 @@ sync with the build matrix. Run `cargo build --locked` followed by
 `python3 scripts/test-installer.py` when changing installation behavior. The
 suite exercises the built CLI; CI runs it on macOS and Linux after the build.
 
-Cargo publication is a separate manual workflow choice through
-`publish_crate=true` and requires `CARGO_REGISTRY_TOKEN`. Registry authorization
-has not been configured. GitHub downloads and Homebrew do not depend on it.
+The workflow publishes release assets on GitHub. mise downloads the pinned
+binary from GitHub Releases. Cargo users can [install from source](installation.md).
 
 Historical npm packages remain JavaScript products. The Rust CLI replaces that
 implementation rather than publishing a native release through the old npm
