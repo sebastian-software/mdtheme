@@ -113,7 +113,7 @@ After checking out your repository, add these steps to a job:
 
 ```yaml
 - name: Install project tools
-  uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3
+  uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
   with:
     version: 2026.9.5
     install_args: --locked
